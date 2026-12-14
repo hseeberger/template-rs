@@ -1,5 +1,6 @@
 edition = "2024"
 
+chain_width     = 80
 max_width       = 100
 reorder_imports = true
 reorder_modules = true
