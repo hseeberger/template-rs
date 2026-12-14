@@ -79,7 +79,7 @@ async fn main() -> ExitCode {
     init_tracing();
 {%- endif %}
 
-    panic::set_hook(Box::new(|panic| error!(%panic, "process panicked")));
+    panic::set_hook(Box::new(|panic| error!(%panic, "panicked")));
 
 {%- if otel %}
 {%- if config %}
